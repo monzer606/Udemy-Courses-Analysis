@@ -1,4 +1,5 @@
 # Udemy Courses Analytics — Power BI Dashboard
+<img width="640" height="361" alt="4" src="https://github.com/user-attachments/assets/04167dcd-2497-4b15-8e42-f3e74673a861" />
 
 [Placeholder: Badges for Power BI Compatibility, Report Format (PBIR), and Repository License]
 
@@ -45,9 +46,17 @@
 | Page | Page ID | Visuals | Analytical Focus |
 | :--- | :--- | :---: | :--- |
 | **1. Executive Overview** | `03988b6a...` | 9 | Headline KPI cards, enrollment and catalog growth trends, and top-level subject comparisons. |
+<img width="640" height="361" alt="4" src="https://github.com/user-attachments/assets/28bdc506-973e-4b5b-8aa5-696c6a8bae76" />
+
 | **2. Subject & Pricing Analysis** | `951d1422...` | 10 | Category breakdowns, paid vs. free splits, price tiers, and instructional level distribution. |
+<img width="649" height="361" alt="5" src="https://github.com/user-attachments/assets/2d8c2758-0e61-458e-bf08-764c05afc1dd" />
+
 | **3. Content & Engagement** | `807fc051...` | 5 | Impact of course duration and lecture counts on reviews and subscriber conversion. |
+<img width="642" height="373" alt="6" src="https://github.com/user-attachments/assets/ac9cdce7-a23a-41a5-9f26-78a8f3c6d834" />
+
 | **4. Course Detail / Drill-Through** | `519d8268...` | 3 | Granular course-level lookup table and targeted drill-through metrics. |
+<img width="649" height="365" alt="7" src="https://github.com/user-attachments/assets/e1be3571-0975-4fa4-8b93-deee6a5c61bf" />
+
 
 ---
 
